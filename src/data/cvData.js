@@ -46,16 +46,16 @@ export const cvData = {
       company: "Freelance / Proyectos Destacados",
       period: "2023 - Actualidad",
       details: [
-        "Diseño y desarrollo de experiencias web a medida.",
-        "Implementación de soluciones para diversos sectores."
+        "Diseño y desarrollo de experiencias web a medida, enfocadas en conversión e identidad de marca.",
+        "Implementación de soluciones para diversos sectores (Arte, Inmobiliaria, Educación, Servicios)."
       ],
       links: [
         { name: "Gamma Barber", url: "https://abraham-oj.github.io/Gama_Barber-AllStars/" },
-        { name: "Actor Vladimir Rivera", url: "#" },
-        { name: "Heladería Chingona", url: "#" },
-        { name: "Artista Plástico León", url: "#" },
-        { name: "Yuyu Math", url: "#" },
-        { name: "Inmobiliaria Luran", url: "#" }
+        { name: "Actor Vladimir Rivera", url: "https://vladimirrivera.com/" },
+        { name: "Heladería Chingona", url: "https://abraham-oj.github.io/Heladeria-La-Chingona/" },
+        { name: "Artista Plástico León", url: "https://j-leon-galeria.netlify.app/" },
+        { name: "Yuyu Math", url: "https://ayudante-matematicas-yuliana.netlify.app/" },
+        { name: "Inmobiliaria Luran", url: "https://inmobiliaria-luran.netlify.app/" }
       ]
     },
     {
@@ -149,7 +149,7 @@ export const cvData = {
     { name: "Digital Marketing", level: 85, icon: "TrendingUp", type: "bar" }
   ],
 
-  // --- GALERÍA PURIFICADA (Solo lo que funciona) ---
+  // GALERÍA (Asegúrate que los nombres coincidan con tus archivos .webp)
   gallery: [
     { src: "/images/diseños/logo-zaid-design.webp", title: "Logo Zaid Designer", category: "logotipos" },
     { src: "/images/diseños/logo-webdev.webp", title: "Logo Zaid WebDev", category: "logotipos" },
