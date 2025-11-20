@@ -1,0 +1,115 @@
+---
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  /* --- PALETA CYBER-VAPOR --- */
+  :root {
+    --neon-cyan: #00ffff; /* Cyan Eléctrico */
+    --neon-pink: #ff00ff; /* Magenta Puro */
+    --neon-blue: #00bfff; /* Deep Sky Blue */
+    --neon-purple: #8a2be2; /* Blue Violet */
+
+    /* Fondo Base (Navy Profundo) */
+    --bg-dark: #0a0a23;
+
+    /* Paneles (Gris Oscuro Translúcido) */
+    --glass-bg: rgba(30, 30, 40, 0.85);
+    --glass-border: rgba(0, 255, 255, 0.3);
+  }
+
+  /* --- RESET BÁSICO --- */
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-dark);
+    color: #eee;
+    font-family: "Fira Code", monospace;
+    overflow: hidden;
+  }
+
+  /* --- SCROLLBAR --- */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--neon-purple);
+    border-radius: 3px;
+  }
+
+  /* --- EFECTOS --- */
+  .box-glow {
+    box-shadow: 0 0 20px rgba(0, 191, 255, 0.2);
+    transition: all 0.3s ease;
+  }
+
+  .box-glow:hover {
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.5);
+    transform: translateY(-3px);
+  }
+
+  .btn-cyber {
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%),
+      linear-gradient(
+        90deg,
+        rgba(255, 0, 0, 0.06),
+        rgba(0, 255, 0, 0.02),
+        rgba(0, 0, 255, 0.06)
+      );
+    background-size:
+      100% 3px,
+      3px 100%;
+    z-index: 9998;
+    pointer-events: none;
+    opacity: 0.15;
+  }
+
+  /* Hover efectos para items */
+  .cert-item:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    transform: translateX(10px);
+    border-left-color: var(--neon-pink) !important;
+  }
+
+  /* Animación cursor */
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+</style>
